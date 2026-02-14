@@ -1,0 +1,6 @@
+13:28:37.880 [main] DEBUG stepDefinitions.DemoFormSteps - screenshot taken, added to ALLURE report
+13:30:51.919 [main] DEBUG stepDefinitions.DemoFormSteps - Form page opened
+13:31:00.564 [main] DEBUG stepDefinitions.DemoFormSteps - All details filled
+13:31:02.650 [main] DEBUG stepDefinitions.DemoFormSteps - submit button clicked
+13:32:30.388 [main] DEBUG stepDefinitions.DemoFormSteps - Form page opened
+13:32:34.802 [main] DEBUG stepDefinitions.DemoFormSteps - screenshot taken, added to ALLURE report
